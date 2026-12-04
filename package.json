@@ -1,0 +1,1 @@
+{"description":"One comedic line in the WiFi router's own voice, explaining why it dropped the connection mid-'I do' at a wedding.","engines":{"node":">=22"},"name":"router-alibi-v2","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
